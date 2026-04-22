@@ -1,0 +1,30 @@
+Objet : Votre facture n°{numéro_client} — Montant dû : {montant_client} €
+
+Bonjour,
+
+Sauf erreur de notre part, il semble que nous n’ayons pas encore reçu le règlement de votre domiciliation pour le mois en cours.
+
+Nous vous serions reconnaissants de bien vouloir régler cette facture dans les meilleurs délais.
+
+Montant à régler : {montant_client}   *Référence client : {numéro_client}
+
+Plusieurs options de paiement s’offrent à vous :
+
+Un paiement rapide et sécurisé par carte bancaire en accédant directement à votre espace client : https://client.sofradom.fr/login,
+ 
+Un virement bancaire sur le compte suivant : FR76 3006 6109 1100 0208 9290 120. Veillez à bien mentionner votre référence client* dans l’ordre de virement,
+
+Établir un chèque à l’ordre de SOFRADOM, en indiquant au dos du chèque votre numéro de référence client*,
+Puis le déposé dans votre agence, ou dans l’une de nos 62 adresses ou en l’envoyant directement à cette adresse : Sofradom, 86 rue voltaire, 93100 Montreuil
+
+Ou encore par espèce, en vous rendant dans l’une de nos 62 adresses : https://www.sofradom.fr/domiciliation-entreprise-paris
+Pour rappel, nous sommes ouverts du lundi au vendredi, de 9h à 13h puis de 14h à 18h du lundi au jeudi, et de 14h à 17h le vendredi.
+ 
+
+Pour une gestion plus pratique et économique, nous vous suggérons de considérer le prélèvement automatique.
+En optant pour cette méthode, vous vous épargniez nos différentes relances et les frais associés.
+Si vous êtes intéressé(e), il vous suffit de nous retourner le mandat de prélèvement ci-joint, dûment rempli et signé, accompagné d'un RIB.
+Le téléphone de l’agence est en maintenance prière de nous contacter par mail.
+Dans l'attente de votre règlement,
+
+Cordialement,
