@@ -1,0 +1,6 @@
+.token_cache.json
+sofradom_logo_sig.gif
+.venv/
+.history/
+__pycache__/
+*.pyc
